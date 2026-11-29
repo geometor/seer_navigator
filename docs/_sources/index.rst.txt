@@ -34,7 +34,6 @@ recent logs
    modules/index.rst
    logs.rst
    demos/index.rst
-   refs/index.rst
    todos/index.rst
    changelog.rst
    connect.rst

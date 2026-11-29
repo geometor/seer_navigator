@@ -1,0 +1,416 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "seer_navigator",
+    "repo_name": "seer_navigator",
+    "title": "SEER Navigator",
+    "base_url": "https://geometor.github.io/seer_navigator",
+    "github_url": "https://github.com/geometor/seer_navigator",
+    "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg"
+  },
+  "cards": {
+    "about": {
+      "id": "about",
+      "docname": "about",
+      "type": "article",
+      "title": "about",
+      "url": "https://geometor.github.io/seer_navigator/about.html",
+      "description": "I have always been deeply interested in architecture and have had the privilege of practicing it in many different domains.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "about",
+      "labels": [
+        "about"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/seer_navigator/changelog.html",
+      "description": "geometor.seer_navigator",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/seer_navigator/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "demo",
+      "url": "https://geometor.github.io/seer_navigator/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "demos",
+      "url": "https://geometor.github.io/seer_navigator/demos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "glossary",
+      "url": "https://geometor.github.io/seer_navigator/glossary.html",
+      "description": "an example of how to structure a glossary item",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "SEER Navigator",
+      "url": "https://geometor.github.io/seer_navigator/",
+      "description": "geometor.seer_navigator is the interactive terminal inspection studio of the interconnected GEOMETOR semantic digital archive. Built with Textual and Rich, it provides an operator’s dashboard for navigating multi-agent visual reasoning…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "SEER Navigator Medallion"
+    },
+    "intro": {
+      "id": "intro",
+      "docname": "intro",
+      "type": "article",
+      "title": "<no title>",
+      "url": "https://geometor.github.io/seer_navigator/intro.html",
+      "description": "Textual TUI browser for inspecting SEER reasoning sessions and trials.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "<no title>"
+    },
+    "logs": {
+      "id": "logs",
+      "docname": "logs",
+      "type": "article",
+      "title": "logs",
+      "url": "https://geometor.github.io/seer_navigator/logs.html",
+      "description": "blog-tags blog-categories blog-drafts blog-archives blog-posts blog-feed",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "logs"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "mission",
+      "url": "https://geometor.github.io/seer_navigator/mission/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "mission"
+    },
+    "modules/api/geometor/seer_navigator/__main__/index": {
+      "id": "modules/api/geometor/seer_navigator/__main__/index",
+      "docname": "modules/api/geometor/seer_navigator/__main__/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.__main__",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/__main__/",
+      "description": "The package entry point into the application.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.__main__"
+    },
+    "modules/api/geometor/seer_navigator/renderers/base_grid/index": {
+      "id": "modules/api/geometor/seer_navigator/renderers/base_grid/index",
+      "docname": "modules/api/geometor/seer_navigator/renderers/base_grid/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.renderers.base_grid",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/renderers/base_grid/",
+      "description": "Provides the BaseGrid class, the foundation for grid rendering widgets.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.renderers.base_grid"
+    },
+    "modules/api/geometor/seer_navigator/renderers/block_grid/index": {
+      "id": "modules/api/geometor/seer_navigator/renderers/block_grid/index",
+      "docname": "modules/api/geometor/seer_navigator/renderers/block_grid/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.renderers.block_grid",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/renderers/block_grid/",
+      "description": "Provides the BlockGrid renderer using specific Unicode block characters.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.renderers.block_grid"
+    },
+    "modules/api/geometor/seer_navigator/renderers/char_grid/index": {
+      "id": "modules/api/geometor/seer_navigator/renderers/char_grid/index",
+      "docname": "modules/api/geometor/seer_navigator/renderers/char_grid/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.renderers.char_grid",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/renderers/char_grid/",
+      "description": "Provides the CharGrid renderer using Unicode block characters.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.renderers.char_grid"
+    },
+    "modules/api/geometor/seer_navigator/renderers/image_grid/index": {
+      "id": "modules/api/geometor/seer_navigator/renderers/image_grid/index",
+      "docname": "modules/api/geometor/seer_navigator/renderers/image_grid/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.renderers.image_grid",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/renderers/image_grid/",
+      "description": "Provides the ImageGrid renderer using PIL and rich-pixels.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.renderers.image_grid"
+    },
+    "modules/api/geometor/seer_navigator/renderers/index": {
+      "id": "modules/api/geometor/seer_navigator/renderers/index",
+      "docname": "modules/api/geometor/seer_navigator/renderers/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.renderers",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/renderers/",
+      "description": "Grid rendering widgets for the Seer Navigator.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.renderers"
+    },
+    "modules/api/geometor/seer_navigator/renderers/solid_grid/index": {
+      "id": "modules/api/geometor/seer_navigator/renderers/solid_grid/index",
+      "docname": "modules/api/geometor/seer_navigator/renderers/solid_grid/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.renderers.solid_grid",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/renderers/solid_grid/",
+      "description": "Provides the SolidGrid renderer using solid block characters.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.renderers.solid_grid"
+    },
+    "modules/api/geometor/seer_navigator/renderers/tiny_grid/index": {
+      "id": "modules/api/geometor/seer_navigator/renderers/tiny_grid/index",
+      "docname": "modules/api/geometor/seer_navigator/renderers/tiny_grid/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.renderers.tiny_grid",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/renderers/tiny_grid/",
+      "description": "Provides the TinyGrid renderer using Unicode half-block characters.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.renderers.tiny_grid"
+    },
+    "modules/api/geometor/seer_navigator/screens/image_view_modal/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/image_view_modal/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/image_view_modal/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.image_view_modal",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/image_view_modal/",
+      "description": "Defines the ImageViewModal screen for selecting image viewing filters.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.image_view_modal"
+    },
+    "modules/api/geometor/seer_navigator/screens/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/",
+      "description": "Screen definitions for the Seer Navigator application.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens"
+    },
+    "modules/api/geometor/seer_navigator/screens/session_screen/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/session_screen/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/session_screen/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.session_screen",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/session_screen/",
+      "description": "Defines the SessionScreen for displaying tasks within a single session.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.session_screen"
+    },
+    "modules/api/geometor/seer_navigator/screens/sessions_screen/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/sessions_screen/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/sessions_screen/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.sessions_screen",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/sessions_screen/",
+      "description": "Defines the SessionsScreen, the initial screen listing all sessions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.sessions_screen"
+    },
+    "modules/api/geometor/seer_navigator/screens/sort_modal/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/sort_modal/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/sort_modal/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.sort_modal",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/sort_modal/",
+      "description": "Defines the SortModal screen for selecting a DataTable column to sort.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.sort_modal"
+    },
+    "modules/api/geometor/seer_navigator/screens/step_screen/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/step_screen/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/step_screen/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.step_screen",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/step_screen/",
+      "description": "Defines the StepScreen for browsing files within a task step.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.step_screen"
+    },
+    "modules/api/geometor/seer_navigator/screens/task_screen/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/task_screen/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/task_screen/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.task_screen",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/task_screen/",
+      "description": "Defines the TaskScreen for displaying steps and summary of a single task.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.task_screen"
+    },
+    "modules/api/geometor/seer_navigator/screens/task_sessions_screen/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/task_sessions_screen/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/task_sessions_screen/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.task_sessions_screen",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/task_sessions_screen/",
+      "description": "Defines the TaskSessionsScreen for viewing a specific task across sessions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.task_sessions_screen"
+    },
+    "modules/api/geometor/seer_navigator/screens/tasks_screen/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/tasks_screen/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/tasks_screen/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.tasks_screen",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/tasks_screen/",
+      "description": "Defines the TasksScreen for displaying aggregated data for all unique tasks.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.tasks_screen"
+    },
+    "modules/api/geometor/seer_navigator/screens/trial_screen/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/trial_screen/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/trial_screen/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.trial_screen",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/trial_screen/",
+      "description": "Defines the TrialViewer widget for displaying trial input/output grids.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.trial_screen"
+    },
+    "modules/api/geometor/seer_navigator/screens/trial_split_view_screen/index": {
+      "id": "modules/api/geometor/seer_navigator/screens/trial_split_view_screen/index",
+      "docname": "modules/api/geometor/seer_navigator/screens/trial_split_view_screen/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.screens.trial_split_view_screen",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/screens/trial_split_view_screen/",
+      "description": "Defines the TrialSplitViewScreen for showing code alongside trial grids.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.screens.trial_split_view_screen"
+    },
+    "modules/api/geometor/seer_navigator/sessions_navigator/index": {
+      "id": "modules/api/geometor/seer_navigator/sessions_navigator/index",
+      "docname": "modules/api/geometor/seer_navigator/sessions_navigator/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.sessions_navigator",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/sessions_navigator/",
+      "description": "Defines the main SessionsNavigator Textual App class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.sessions_navigator"
+    },
+    "modules/api/geometor/seer_navigator/task_viewer/index": {
+      "id": "modules/api/geometor/seer_navigator/task_viewer/index",
+      "docname": "modules/api/geometor/seer_navigator/task_viewer/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.task_viewer",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/task_viewer/",
+      "description": "A Textual app that displays ARC-style colored grids with grid lines separating the cells. It demonstrates several rendering methods (image-based, Unicode block, and half-block) with grid lines.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.task_viewer"
+    },
+    "modules/api/geometor/seer_navigator/tasks_navigator/index": {
+      "id": "modules/api/geometor/seer_navigator/tasks_navigator/index",
+      "docname": "modules/api/geometor/seer_navigator/tasks_navigator/index",
+      "type": "article",
+      "title": "geometor.seer_navigator.tasks_navigator",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/geometor/seer_navigator/tasks_navigator/",
+      "description": "Defines the main TasksNavigator Textual App class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "geometor.seer_navigator.tasks_navigator"
+    },
+    "modules/api/index": {
+      "id": "modules/api/index",
+      "docname": "modules/api/index",
+      "type": "article",
+      "title": "API Reference",
+      "url": "https://geometor.github.io/seer_navigator/modules/api/",
+      "description": "This page contains auto-generated API reference documentation 1.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "API Reference"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "modules",
+      "url": "https://geometor.github.io/seer_navigator/modules/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "modules"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "todos",
+      "url": "https://geometor.github.io/seer_navigator/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "usage",
+      "url": "https://geometor.github.io/seer_navigator/usage/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/seer_navigator/_static/medallion.svg",
+      "image_alt": "usage"
+    }
+  },
+  "labels": {
+    "about": "about",
+    "connect": "connect"
+  }
+}

@@ -8,3 +8,4 @@ dist/
 __pycache__
 tags
 .aider*
+docsrc/_static/social/*.png.sha
